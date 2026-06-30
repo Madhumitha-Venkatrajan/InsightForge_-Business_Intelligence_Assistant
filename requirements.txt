@@ -1,0 +1,16 @@
+pandas
+numpy
+streamlit
+plotly
+matplotlib
+seaborn
+scikit-learn
+langchain
+langchain-community
+langchain-openai
+langchain-core
+faiss-cpu
+python-dotenv
+pydantic
+tiktoken
+openai
